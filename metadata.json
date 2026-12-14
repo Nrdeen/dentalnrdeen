@@ -1,0 +1,6 @@
+{
+  "name": "DentalVision AI",
+  "description": "DentalVision AI — Multimodal Digital Dentistry & Clinical Decision Support Workstation",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
